@@ -1,0 +1,50 @@
+---
+title: "Herramientas de visualización"
+description: "Herramientas para crear visualizaciones de datos, gráficos interactivos y redes a partir de tus conjuntos de datos."
+---
+
+La visualización de datos es la última fase del ciclo de Datosfera Lab: transforma el dataset analizado en representaciones visuales que comunican los hallazgos de forma clara y accesible. Existen herramientas para diferentes tipos de visualización, desde gráficos estadísticos hasta redes de relaciones y líneas de tiempo.
+
+## Herramientas de visualización
+
+<CardGroup cols={2}>
+  <Card title="Tableau Public" icon="chart-bar" href="https://public.tableau.com/app/discover">
+    Plataforma de visualización de datos interactiva. Permite crear dashboards, gráficos de barras, mapas y mucho más a partir de hojas de cálculo o bases de datos. La versión pública es gratuita y publica las visualizaciones en línea.
+  </Card>
+  <Card title="Datawrapper" icon="chart-line" href="https://www.datawrapper.de/">
+    Herramienta en línea para crear gráficos, mapas y tablas interactivas de forma rápida. Muy usada en periodismo de datos. No requiere instalación ni programación; se trabaja directamente desde el navegador.
+  </Card>
+  <Card title="Gephi" icon="circle-nodes" href="https://gephi.org/">
+    Software especializado en visualización y análisis de redes y grafos. Ideal para explorar relaciones entre entidades: redes sociales, redes de citas, mapas de conexiones. Genera visualizaciones de alta calidad exportables.
+  </Card>
+  <Card title="Cosmograph" icon="share-nodes" href="https://cosmograph.app/">
+    Herramienta de visualización de grafos y redes de gran escala en el navegador. Permite explorar millones de nodos y conexiones de forma interactiva, con soporte para archivos CSV de nodos y aristas.
+  </Card>
+  <Card title="Histropedia" icon="timeline" href="https://js.histropedia.com/">
+    Plataforma para crear líneas de tiempo interactivas a partir de datos de Wikidata. Especialmente útil para proyectos de historia y patrimonio que trabajan con eventos ordenados cronológicamente.
+  </Card>
+</CardGroup>
+
+## ¿Qué herramienta usar para cada tipo de visualización?
+
+<Tabs>
+  <Tab title="Gráficos estadísticos">
+    Para gráficos de barras, líneas, dispersión o tablas a partir de datos tabulares, usa **Datawrapper** (más sencillo, orientado a publicación) o **Tableau Public** (más potente, con capacidades de dashboard).
+  </Tab>
+  <Tab title="Redes y relaciones">
+    Para visualizar conexiones entre entidades (quién conoce a quién, qué documentos se citan entre sí, etc.), usa **Gephi** para análisis en profundidad o **Cosmograph** si tu red tiene muchos miles de nodos.
+  </Tab>
+  <Tab title="Líneas de tiempo">
+    Para representar eventos ordenados en el tiempo, especialmente cuando los datos provienen de Wikidata, **Histropedia** es la opción más directa.
+  </Tab>
+</Tabs>
+
+## Buenas prácticas de visualización
+
+<Tip>
+  Antes de elegir el tipo de gráfico, pregúntate: **¿qué quiero que el lector entienda con esta visualización?** El tipo de gráfico debe seguir al mensaje, no al revés. Un gráfico de barras comunica comparaciones; una línea comunica tendencias en el tiempo; un mapa comunica distribución geográfica.
+</Tip>
+
+<Note>
+  Tableau Public publica todas las visualizaciones de forma pública en internet. Si tus datos son sensibles o aún no están listos para publicar, trabaja primero en local con Gephi o exporta los gráficos desde Datawrapper sin publicarlos.
+</Note>

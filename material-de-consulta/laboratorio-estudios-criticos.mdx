@@ -1,0 +1,110 @@
+---
+title: "Laboratorio de estudios críticos de datos"
+description: "Recursos, herramientas y materiales de las sesiones del Laboratorio de Estudios Críticos de Datos: recopilación, scraping, análisis de texto y visualización."
+---
+
+El Laboratorio de Estudios Críticos de Datos es un espacio de formación que combina la práctica técnica con una reflexión crítica sobre la producción, circulación y uso de los datos. Parte de la premisa de que los datos no son neutros: son construidos en contextos específicos, por actores con intereses particulares, y su interpretación tiene consecuencias políticas y sociales.
+
+<Info>
+  Este laboratorio complementa el ciclo general de Datosfera Lab con una mirada más analítica y teórica. Los materiales de cada sesión están pensados para trabajar en conjunto: primero la reflexión conceptual, luego la práctica con herramientas.
+</Info>
+
+## Sesión 1: Presentación del laboratorio
+
+La primera sesión introduce el marco teórico de los estudios críticos de datos y presenta la metodología de trabajo del laboratorio.
+
+- [Ver presentación en Canva](https://www.canva.com/design/DAGhSAK14DE/ns05dufjCOiaT42ZuNzncg/view?utm_content=DAGhSAK14DE&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h01b15a7051)
+
+## Sesión 2: Recopilación de datos digitales
+
+Esta sesión cubre técnicas para recopilar datos de plataformas digitales usando herramientas especializadas de la Digital Methods Initiative (DMI).
+
+### Zeeschuimer — captura de datos de plataformas
+
+Zeeschuimer es una extensión de Firefox desarrollada por la DMI que captura datos de plataformas como TikTok, Instagram y Twitter mientras navegas por ellas.
+
+<Steps>
+  <Step title="Descargar Zeeschuimer de GitHub">
+    Accede al [repositorio de Zeeschuimer en GitHub](https://github.com/digitalmethodsinitiative/zeeschuimer) y descarga el archivo ZIP de la extensión desde la sección de releases.
+  </Step>
+  <Step title="Abrir la página de depuración de Firefox">
+    En Firefox, navega a la siguiente URL para acceder al gestor de extensiones en modo desarrollador:
+
+    ```
+    about:debugging#/runtime/this-firefox
+    ```
+  </Step>
+  <Step title="Instalar la extensión">
+    Descomprime el archivo ZIP descargado. En la página de depuración, haz clic en **Cargar complemento temporal** y selecciona el archivo `manifest.json` dentro de la carpeta descomprimida de Zeeschuimer.
+  </Step>
+  <Step title="Usar la extensión">
+    Abre una nueva pestaña en Firefox. La extensión de Zeeschuimer aparecerá en la barra de herramientas. Navega por la plataforma que quieres capturar y la extensión registrará automáticamente los datos en formato NDJSON.
+  </Step>
+  <Step title="Convertir los datos a CSV">
+    Usa [Zeehaven](https://publicdatalab.github.io/zeehaven/) para convertir los archivos NDJSON generados por Zeeschuimer a formato CSV, compatible con hojas de cálculo y otras herramientas de análisis.
+  </Step>
+</Steps>
+
+### Scraper de Google — Digital Methods Initiative
+
+El scraper de motores de búsqueda de la DMI permite recopilar resultados de búsqueda de Google de forma sistemática.
+
+- [Acceder al Search Engine Scraper de la DMI](https://tools.digitalmethods.net/beta/searchEngineScraper/)
+
+### YouTube Data Tools
+
+Herramienta de la DMI para recopilar datos de YouTube: videos, comentarios, canales y redes de relación entre videos.
+
+- [Acceder a YouTube Data Tools](https://ytdt.digitalmethods.net/)
+
+### Recursos del investigador Bernhard Rieder (DMI)
+
+Bernhard Rieder es investigador de la Universidad de Ámsterdam y uno de los principales desarrolladores de las herramientas de la DMI.
+
+- [Canal de YouTube de Bernhard Rieder](https://www.youtube.com/@BernhardRiederAmsterdam) — tutoriales y charlas sobre métodos digitales y análisis de plataformas
+- [Engines of Order: A Mechanology of Algorithmic Techniques](https://monoskop.org/images/9/97/Rieder_Bernhard_Engines_of_Order_A_Mechanology_of_Algorithmic_Techniques_2020.pdf) — libro de referencia sobre el funcionamiento político y técnico de los algoritmos
+
+### Lectura de referencia
+
+- [La causa de los datos: En busca de una agenda común para América Latina](https://cdn.prod.website-files.com/623cf23ab4be545a1e504dba/67d2ee04c2a096abde899b7c_La%20causa%20de%20los%20datos_WP%20\(1\).pdf)
+
+---
+
+## Sesión 3: Visualización de datos
+
+Esta sesión introduce herramientas de visualización para transformar los datos recopilados en representaciones visuales comprensibles.
+
+**Herramientas de visualización usadas en esta sesión:**
+
+- [Tableau Public](https://public.tableau.com/app/discover) — plataforma de dashboards e infografías interactivas
+- [Gephi](https://gephi.org/) — software para visualización y análisis de redes
+- [Cosmograph](https://cosmograph.app/) — visualización de redes de gran escala en el navegador
+
+<Tip>
+  ¿Olvidaste traer tu dataset? Puedes descargar conjuntos de datos de práctica desde [esta carpeta compartida en Google Drive](https://drive.google.com/drive/folders/1OBJXxX-ylZCG54bOQ-FIEXIwVBlDoGhk?usp=sharing) para trabajar durante la sesión.
+</Tip>
+
+---
+
+## Sesión 4: Análisis de texto
+
+Esta sesión aborda herramientas de procesamiento y posprocesamiento de texto para el análisis de corpus.
+
+**Herramienta principal:**
+
+- [AntConc](https://www.laurenceanthony.net/software/antconc/) — software gratuito para análisis lingüístico de corpus de texto. Permite calcular frecuencias, buscar concordancias, analizar colocaciones y generar listas de palabras clave.
+
+---
+
+## Sesión 5: Transcripciones y análisis de frecuencias
+
+La última sesión combina la descarga automática de transcripciones de videos de YouTube con el análisis de frecuencias léxicas mediante bigramas.
+
+**Herramientas:**
+
+- [Descarga de transcripciones de YouTube con Whisper](https://colab.research.google.com/github/ArthurFDLR/whisper-youtube/blob/main/whisper_youtube.ipynb) — cuaderno de Google Colab que usa el modelo Whisper de OpenAI para transcribir automáticamente el audio de videos de YouTube.
+- [Repositorio para generación de bigramas](https://github.com/abregation/vik_data) — código compartido por el Profesor Víctor Ábrego para el análisis de bigramas a partir de corpus de texto.
+
+<Note>
+  Los materiales del repositorio de bigramas fueron compartidos por el Profesor Víctor Ábrego. Si usas este código en tu proyecto, incluye el reconocimiento correspondiente.
+</Note>

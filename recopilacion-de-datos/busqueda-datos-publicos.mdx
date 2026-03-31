@@ -1,0 +1,108 @@
+---
+title: "Búsqueda de datos públicos"
+description: "Descubre cómo encontrar datasets abiertos en portales gubernamentales, repositorios, buscadores especializados y bases de datos internacionales."
+icon: magnifying-glass
+---
+
+¿Los datos que quieres estudiar ya están disponibles en abierto en la web? Este es el escenario más rápido y sencillo. Existen una gran cantidad de fuentes de datos en abierto a partir de las cuales puedes recuperar datasets ya estructurados y en formatos estándar, listos para importar y analizar.
+
+## Tipos de fuentes de datos abiertos
+
+Las fuentes de datos públicos se organizan en tres grandes categorías según su origen y propósito.
+
+<CardGroup cols={3}>
+  <Card title="Catálogos gubernamentales" icon="building-columns">
+    Portales oficiales de administraciones públicas que publican datos sobre servicios, estadísticas e información de interés ciudadano. Suelen ofrecer datos en formatos CSV, JSON o XLS directamente descargables.
+  </Card>
+  <Card title="Repositorios de datos" icon="database">
+    Plataformas creadas para compartir datasets de cualquier temática. Los datos son subidos por usuarios, investigadores o instituciones y están disponibles bajo licencias abiertas.
+  </Card>
+  <Card title="Buscadores especializados" icon="magnifying-glass">
+    Herramientas de búsqueda indexadas específicamente para encontrar datasets publicados en la web, independientemente de dónde estén alojados.
+  </Card>
+</CardGroup>
+
+## Fuentes recomendadas
+
+### Catálogos de datos gubernamentales
+
+<CardGroup cols={2}>
+  <Card title="Datos Abiertos de Colombia" icon="globe" href="https://www.datos.gov.co/">
+    Portal oficial del gobierno colombiano con miles de conjuntos de datos sobre educación, salud, economía, territorio y servicios públicos.
+  </Card>
+  <Card title="Bases bibliográficas de libre acceso (SIC)" icon="book-open" href="https://www.sic.gov.co/bases-y-repositorios-bibliograficos-de-libre-acceso">
+    Repositorio de la Superintendencia de Industria y Comercio de Colombia con recursos de acceso libre.
+  </Card>
+</CardGroup>
+
+### Repositorios y comunidades de datos
+
+<CardGroup cols={2}>
+  <Card title="Kaggle Datasets" icon="chart-bar" href="https://www.kaggle.com/datasets">
+    Plataforma de ciencia de datos con una gran comunidad y miles de datasets públicos de todo tipo. Especialmente útil para proyectos de aprendizaje.
+  </Card>
+  <Card title="Kaggle Colombia" icon="flag" href="https://www.kaggle.com/search?q=Colombia+in%3Adatasets">
+    Búsqueda filtrada en Kaggle para datasets relacionados con Colombia: demografía, economía, salud, educación y más.
+  </Card>
+  <Card title="Datos Abiertos Colombia (GitHub)" icon="code-branch" href="https://github.com/xergioalex/datos-abiertos-colombia">
+    Recopilación colaborativa en GitHub de fuentes de datos abiertos de Colombia, mantenida por la comunidad.
+  </Card>
+  <Card title="Awesome Datasets Colombia" icon="star" href="https://github.com/OpenDataCo/awesome-datasets-colombia">
+    Lista curada por OpenDataCo con los mejores datasets disponibles sobre Colombia, organizada por temática.
+  </Card>
+</CardGroup>
+
+### Datos temáticos
+
+<CardGroup cols={2}>
+  <Card title="Open Data Salud Colombia" icon="heart-pulse" href="https://github.com/proyais/openDataSalud">
+    Repositorio con datasets específicos del sector salud en Colombia, incluyendo indicadores epidemiológicos y de servicios sanitarios.
+  </Card>
+  <Card title="GitHub" icon="github" href="https://github.com/">
+    Muchos investigadores y organizaciones publican sus datasets directamente en repositorios de GitHub. Busca con términos como "dataset", "datos abiertos" o el tema que te interese.
+  </Card>
+</CardGroup>
+
+### Buscadores de datasets
+
+<CardGroup cols={1}>
+  <Card title="Google Dataset Search" icon="google" href="https://datasetsearch.research.google.com/">
+    Motor de búsqueda de Google especializado en encontrar datasets publicados en cualquier web. Permite filtrar por tema, formato, fecha de actualización y licencia de uso.
+  </Card>
+</CardGroup>
+
+## Cómo evaluar la calidad de un dataset
+
+Encontrar un dataset es solo el primer paso. Antes de trabajar con él, es importante verificar que cumple unos mínimos de calidad.
+
+<Tip>
+  Antes de descargar y usar un dataset, responde estas preguntas: ¿Quién lo publicó y es una fuente fiable? ¿Cuándo fue la última actualización? ¿Está documentado (qué significa cada columna)? ¿Bajo qué licencia se puede usar? ¿Tiene valores nulos o errores evidentes? Un dataset de buena calidad ahorra mucho trabajo en la fase de limpieza.
+</Tip>
+
+<AccordionGroup>
+  <Accordion title="Origen y fiabilidad">
+    Prioriza datasets publicados por instituciones oficiales, organizaciones reconocidas o comunidades con reputación establecida. Comprueba si el dataset tiene documentación (un README o un diccionario de datos que explique qué contiene cada columna).
+  </Accordion>
+  <Accordion title="Actualidad y cobertura temporal">
+    Verifica la fecha de la última actualización y el rango temporal que cubre el dataset. Para algunos análisis es fundamental trabajar con datos recientes; para otros, la serie histórica es lo más valioso.
+  </Accordion>
+  <Accordion title="Formato y estructura">
+    Los formatos más fáciles de trabajar son CSV, XLS/XLSX y JSON. Comprueba que el archivo tiene una estructura tabular clara (una fila por registro, una columna por variable) antes de descargarlo.
+  </Accordion>
+  <Accordion title="Licencia de uso">
+    Asegúrate de que la licencia del dataset permite su uso para el propósito de tu proyecto. Las licencias más comunes en datos abiertos son Creative Commons (CC0, CC BY, CC BY-SA). Una licencia CC0 permite cualquier uso sin restricciones.
+  </Accordion>
+</AccordionGroup>
+
+## Continúa con la recopilación
+
+Si los datos que necesitas no están disponibles de forma pública, consulta los otros dos métodos.
+
+<CardGroup cols={2}>
+  <Card title="Recogida de datos propia" icon="pen-to-square" href="/recopilacion-de-datos/recogida-de-datos">
+    Diseña y distribuye un cuestionario para generar tus propios datos cuando no existen registros previos.
+  </Card>
+  <Card title="Solicitud de datos" icon="file-signature" href="/recopilacion-de-datos/solicitud-de-datos">
+    Aprende a pedir formalmente datos a instituciones cuando existen pero no son de acceso libre.
+  </Card>
+</CardGroup>

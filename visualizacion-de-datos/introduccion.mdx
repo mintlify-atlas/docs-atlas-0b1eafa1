@@ -1,0 +1,142 @@
+---
+title: "Introducción a la visualización de datos"
+description: "Aprende por qué la visualización de datos es esencial para comunicar información y descubrir patrones, y cuándo usar cada tipo de gráfico."
+---
+
+Si tuvieses una tabla de datos con la evolución de matriculados durante 50 años, ¿qué harías para determinar si ese valor aumenta o decrece con el tiempo? Existen múltiples maneras para ello, pero lo que sin duda sería más rápido es construir un gráfico de columnas o líneas con dichos valores en el que **de un solo vistazo podamos detectar si hay alguna tendencia y cómo es esta**.
+
+Gracias a la visualización de datos podemos realizar representaciones gráficas que hacen posible que la información sea rápida y fácilmente comprensible. Mediante la observación podemos detectar patrones o tendencias —como el aumento o descenso de matriculados con el paso del tiempo— y valores anómalos —como asignaturas con una mayor cantidad de aprobados o suspensos que el resto.
+
+## ¿Por qué visualizar datos?
+
+La visualización no es un paso opcional al final del análisis: forma parte del proceso completo de trabajo con datos. Visualizar tiene tres funciones principales:
+
+- **Explorar**: durante el análisis, los gráficos te ayudan a entender la estructura del dataset y a detectar anomalías antes de sacar conclusiones.
+- **Analizar**: algunas preguntas solo se responden visualmente — una correlación o una tendencia temporal son difíciles de percibir en una tabla.
+- **Comunicar**: el resultado final de un proyecto de datos suele ser una visualización que transmite el hallazgo principal a una audiencia que no ha leído los datos en crudo.
+
+<Note>
+  En Datosfera Lab, las visualizaciones son con frecuencia el resultado principal de un proyecto. Dedica tiempo a construirlas bien: una visualización clara comunica más que páginas de texto o tablas numéricas.
+</Note>
+
+## Tipos de gráficos y cuándo usarlos
+
+Elegir el tipo de gráfico correcto es la primera decisión de cualquier visualización. La elección depende del tipo de datos y de la pregunta que quieres responder.
+
+<Tabs>
+  <Tab title="Comparación">
+    Usa estos gráficos cuando quieras comparar valores entre categorías distintas.
+
+    **Gráfico de barras (columnas)**
+    - Compara cantidades entre categorías discretas.
+    - Ideal para responder: *¿Qué categoría tiene el valor más alto?*
+    - Ejemplo: número de proyectos abiertos por departamento.
+
+    **Gráfico de barras horizontal**
+    - Igual que el anterior, pero más cómodo cuando las etiquetas de categoría son largas.
+    - Ejemplo: comparativa de presupuesto entre municipios.
+
+    **Gráfico de puntos (dot plot)**
+    - Alternativa más limpia al gráfico de barras cuando hay muchas categorías.
+    - Reduce el ruido visual manteniendo la comparación clara.
+  </Tab>
+  <Tab title="Evolución temporal">
+    Usa estos gráficos cuando el eje horizontal representa tiempo.
+
+    **Gráfico de líneas**
+    - Muestra cómo evoluciona una o varias variables a lo largo del tiempo.
+    - Ideal para: tendencias, ciclos, cambios graduales.
+    - Ejemplo: evolución del número de matriculados por año.
+
+    **Gráfico de área**
+    - Variante del gráfico de líneas que rellena el área bajo la curva.
+    - Útil para enfatizar el volumen total o la acumulación.
+
+    **Gráfico de barras agrupadas o apiladas**
+    - Permite comparar la composición de una categoría en distintos momentos del tiempo.
+    - Ejemplo: distribución de aprobados, suspensos y no presentados por convocatoria.
+  </Tab>
+  <Tab title="Proporción y composición">
+    Usa estos gráficos cuando quieras mostrar cómo se divide un total entre partes.
+
+    **Gráfico de sectores (tarta / pie)**
+    - Muestra la proporción de cada parte respecto al total.
+    - Funciona bien con pocas categorías (2–5) y diferencias claras.
+    - Evítalo cuando tengas muchas categorías similares en tamaño.
+
+    **Gráfico de donut**
+    - Variante del gráfico de sectores con el centro vacío.
+    - El espacio central puede usarse para mostrar el valor total.
+
+    **Gráfico de barras apiladas al 100%**
+    - Muestra la composición porcentual de varias categorías.
+    - Útil para comparar proporciones entre grupos distintos.
+  </Tab>
+  <Tab title="Distribución y correlación">
+    Usa estos gráficos cuando quieras entender cómo se distribuyen los valores o si dos variables están relacionadas.
+
+    **Histograma**
+    - Muestra la distribución de frecuencias de una variable numérica continua.
+    - Ideal para ver si los datos siguen una distribución normal o están sesgados.
+
+    **Diagrama de caja (box plot)**
+    - Resume la distribución con la mediana, los cuartiles y los valores atípicos.
+    - Perfecto para comparar la distribución de una variable entre varios grupos.
+
+    **Diagrama de dispersión (scatter plot)**
+    - Muestra la relación entre dos variables numéricas.
+    - Permite detectar correlaciones, agrupaciones y outliers.
+    - Ejemplo: relación entre horas de estudio y calificación media.
+  </Tab>
+  <Tab title="Geográficos">
+    Usa estos gráficos cuando los datos tengan una dimensión espacial o territorial.
+
+    **Mapa coroplético**
+    - Colorea regiones geográficas según el valor de una variable.
+    - Ideal para mostrar distribución territorial de indicadores.
+    - Ejemplo: tasa de desempleo por provincia.
+
+    **Mapa de puntos**
+    - Coloca puntos sobre un mapa para indicar ubicaciones o concentraciones.
+    - Útil para datos georreferenciados con coordenadas precisas.
+  </Tab>
+</Tabs>
+
+<Tip>
+  Antes de elegir un gráfico, hazte estas dos preguntas: **¿qué tipo de dato tengo?** (categórico, numérico, temporal, geográfico) y **¿qué quiero comunicar?** (comparación, evolución, proporción, distribución, relación). La respuesta a ambas preguntas determina el tipo de gráfico más adecuado.
+</Tip>
+
+## Principios básicos de una buena visualización
+
+Un gráfico efectivo no es solo correcto técnicamente: también es legible, honesto y enfocado. Ten en cuenta estos principios desde el principio:
+
+<AccordionGroup>
+  <Accordion title="Simplicidad ante todo">
+    Cada elemento visual que añades a un gráfico debe justificarse. Elimina las líneas de cuadrícula innecesarias, los colores decorativos y las etiquetas redundantes. El objetivo es que la persona que mira el gráfico llegue al mensaje principal sin esfuerzo.
+  </Accordion>
+  <Accordion title="Etiquetas y títulos claros">
+    Un gráfico sin título ni etiquetas de ejes no es auto explicativo. Incluye siempre: un título descriptivo, etiquetas para cada eje con su unidad de medida, y una fuente si los datos son externos.
+  </Accordion>
+  <Accordion title="Uso honesto de la escala">
+    Los ejes que no empiezan en cero pueden exagerar diferencias pequeñas. Si truncas un eje, indica claramente que lo has hecho. Nunca uses escalas que distorsionen la percepción visual de los datos.
+  </Accordion>
+  <Accordion title="Colores con propósito">
+    Usa el color para transmitir información, no para decorar. Elige paletas que sean accesibles para personas con daltonismo y que tengan contraste suficiente. Limita el número de colores distintos a los estrictamente necesarios.
+  </Accordion>
+  <Accordion title="Una visualización, un mensaje">
+    Intenta que cada gráfico comunique una sola idea principal. Si tienes varios hallazgos, crea varios gráficos en lugar de uno solo sobrecargado.
+  </Accordion>
+</AccordionGroup>
+
+## Próximos pasos
+
+Ahora que conoces los tipos de gráficos y los principios que guían una buena visualización, el siguiente paso es aprender a construirlas de forma práctica.
+
+<CardGroup cols={2}>
+  <Card title="Elaboración de visualizaciones" icon="chart-line" href="/visualizacion-de-datos/elaboracion-de-visualizaciones">
+    Sigue el proceso paso a paso para crear gráficos con Google Sheets, LibreOffice y otras herramientas accesibles.
+  </Card>
+  <Card title="Herramientas de visualización" icon="wrench" href="/herramientas/visualizacion">
+    Consulta las herramientas recomendadas en Datosfera Lab para crear visualizaciones, desde hojas de cálculo hasta plataformas especializadas.
+  </Card>
+</CardGroup>

@@ -1,0 +1,89 @@
+---
+title: "Importación de datos"
+description: "Cómo importar archivos de texto a tu hoja de cálculo de forma correcta y evitar los errores que afectan al análisis posterior."
+---
+
+La importación de datos desde un archivo de texto a una hoja de cálculo es uno de los momentos más sensibles de todo el proceso. Si no se realiza con precaución, puede introducir problemas en los datos que afecten al análisis. La buena noticia es que la solución siempre es sencilla: basta con repetir la importación y corregir los parámetros.
+
+<Tip>
+  Antes de importar, abre el archivo de texto con un editor de texto plano para identificar el separador usado (coma, punto y coma, tabulación) y la codificación de caracteres (UTF-8, Latin-1, etc.). Esto te ahorrará varios problemas.
+</Tip>
+
+## Problemas frecuentes en la importación
+
+Los errores más habituales — y que debes revisar siempre — son los siguientes:
+
+<AccordionGroup>
+  <Accordion title="Separador de campos incorrecto" icon="columns-3">
+    Los archivos CSV pueden usar distintos separadores: coma (`,`), punto y coma (`;`) o tabulación. Si tu herramienta interpreta mal el separador, todas las columnas aparecerán unidas en una sola. Verifica el separador correcto antes de importar y selecciónalo explícitamente en el asistente de importación.
+  </Accordion>
+  <Accordion title="Codificación de caracteres incorrecta" icon="font">
+    Si el archivo está guardado en una codificación distinta a la que espera tu herramienta (por ejemplo, Latin-1 en lugar de UTF-8), los caracteres especiales del español — tildes, eñes, signos de interrogación — se mostrarán como símbolos extraños o cuadrados. Selecciona siempre **UTF-8** como primera opción; si los caracteres siguen fallando, prueba con **ISO-8859-1** (Latin-1).
+  </Accordion>
+  <Accordion title="Fechas y números mal interpretados" icon="calendar">
+    Las fechas y los números decimales tienen formatos distintos según el idioma del sistema. Un número como `1.234,56` (formato europeo) puede interpretarse incorrectamente si la herramienta espera `1,234.56` (formato anglosajón). Revisa siempre las columnas de fechas y cifras tras la importación para confirmar que se han leído correctamente.
+  </Accordion>
+  <Accordion title="Cabeceras no detectadas" icon="heading">
+    Si la primera fila del archivo contiene los nombres de las columnas, asegúrate de marcar la opción correspondiente en el asistente de importación. Si no lo haces, la cabecera aparecerá como una fila de datos más y los nombres de columna serán genéricos (A, B, C…).
+  </Accordion>
+  <Accordion title="Filas o columnas vacías inesperadas" icon="table-cells">
+    Algunos archivos incluyen líneas en blanco al principio, al final o entre los datos. Estas filas vacías pueden interferir con fórmulas y filtros. Revisa el archivo antes de importar y, si es necesario, elimínalas una vez cargado el dataset.
+  </Accordion>
+</AccordionGroup>
+
+## Cómo importar según tu herramienta
+
+<Tabs>
+  <Tab title="Google Sheets">
+    <Steps>
+      <Step title="Abre un documento nuevo">
+        Ve a [sheets.google.com](https://sheets.google.com) y crea una hoja de cálculo en blanco.
+      </Step>
+      <Step title="Importa el archivo">
+        Haz clic en **Archivo → Importar**. En la ventana emergente, sube el archivo desde tu equipo o selecciónalo desde Google Drive.
+      </Step>
+      <Step title="Configura los parámetros">
+        Elige el **tipo de separador** (detectar automáticamente, coma, punto y coma o personalizado) y selecciona **UTF-8** como codificación si la opción está disponible.
+      </Step>
+      <Step title="Verifica el resultado">
+        Comprueba que cada columna contiene el tipo de dato correcto y que los caracteres especiales se ven bien. Si algo falla, repite la importación con parámetros diferentes.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="LibreOffice Calc">
+    <Steps>
+      <Step title="Abre el archivo directamente">
+        Haz doble clic sobre el archivo CSV o ve a **Archivo → Abrir**. LibreOffice detectará que es un archivo de texto y abrirá automáticamente el asistente de importación.
+      </Step>
+      <Step title="Configura la codificación">
+        En el primer paso del asistente, selecciona la **codificación de caracteres**. Prueba primero con **Unicode (UTF-8)**; si los caracteres especiales no se ven correctamente, cambia a **Europa occidental (ISO-8859-1)**.
+      </Step>
+      <Step title="Elige el separador">
+        En el segundo paso, marca el **separador de campos** correcto. Verás una vista previa de cómo quedarán las columnas, lo que te permite verificar antes de confirmar.
+      </Step>
+      <Step title="Confirma y revisa">
+        Haz clic en **Aceptar** y comprueba el resultado. Si ves columnas mal repartidas o caracteres incorrectos, cierra sin guardar y vuelve a abrir el archivo para repetir el proceso.
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Microsoft Excel">
+    <Steps>
+      <Step title="Usa el asistente de importación">
+        En lugar de abrir el CSV directamente (lo que puede causar problemas de codificación), ve a **Datos → Obtener datos externos → Desde texto/CSV**. Esto abre el asistente completo con todas las opciones.
+      </Step>
+      <Step title="Selecciona el origen del archivo">
+        En el campo **Origen del archivo**, elige **65001: Unicode (UTF-8)**. Si el archivo usa otra codificación, selecciona la correspondiente.
+      </Step>
+      <Step title="Define el delimitador">
+        Selecciona el delimitador correcto (coma, punto y coma o tabulación) y observa la vista previa para confirmar que las columnas se separan correctamente.
+      </Step>
+      <Step title="Carga los datos">
+        Haz clic en **Cargar** para importar los datos a la hoja de cálculo. Revisa las columnas de fechas y números para verificar que el formato es el esperado.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+<Warning>
+  Evita abrir archivos CSV con doble clic directamente en Excel. Este método utiliza la configuración regional del sistema sin darte la opción de elegir la codificación, lo que provoca con frecuencia problemas con los caracteres especiales del español.
+</Warning>

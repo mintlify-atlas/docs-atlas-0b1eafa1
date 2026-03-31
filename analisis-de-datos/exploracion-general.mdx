@@ -1,0 +1,70 @@
+---
+title: "Exploración general de los datos"
+description: "Cómo obtener una visión panorámica del dataset antes del análisis principal: distribución, tamaño, variables y primeros hallazgos."
+---
+
+Con los datos preparados y revisados en la hoja de cálculo, llega el momento del análisis. Antes de responder a la pregunta central del proyecto, conviene hacer una exploración general para comprender y contextualizar mejor los datos y los resultados que obtendrás a continuación.
+
+<Info>
+  La exploración general no pretende dar respuestas definitivas, sino darte una panorámica del dataset: cuántos datos tienes, cómo están distribuidos y qué peculiaridades presenta la muestra.
+</Info>
+
+## Flujo de trabajo
+
+En Datosfera Lab desarrollamos el análisis entre las sesiones 6 y 7:
+
+<Steps>
+  <Step title="Seminario de introducción a las técnicas de análisis">
+    Presentación de las principales técnicas de análisis de la herramienta escogida, trabajando en conjunto sobre el dataset de prueba para practicar antes de abordar los datos del proyecto.
+  </Step>
+  <Step title="Puesta en común de hallazgos previos">
+    El equipo comparte las cuestiones y observaciones que hayan llamado la atención durante las fases de recogida y limpieza de datos, para tomarlas como punto de partida de la exploración.
+  </Step>
+  <Step title="Elección del método de análisis principal">
+    A partir de la exploración inicial y del objetivo del proyecto, el equipo decide qué método estadístico o analítico usará en la fase siguiente.
+  </Step>
+  <Step title="Exploración y análisis del dataset">
+    El equipo realiza la exploración y el análisis de forma autónoma, con coordinación y apoyo para guiar el proceso y asegurar su correcta realización.
+  </Step>
+  <Step title="Validación de resultados">
+    Antes de dar por cerrado el análisis, se validan los resultados para detectar posibles errores de cálculo o interpretaciones incorrectas.
+  </Step>
+</Steps>
+
+## Por qué explorar antes de analizar
+
+Imagina que tu objetivo es conocer cuántas horas estudian de media los alumnos por curso. Antes de calcular promedios, necesitas saber cuántas personas han respondido la encuesta. Puede ocurrir que algunos cursos tengan una tasa de respuesta alta mientras que en otros solo han participado dos o tres personas. Sin ese contexto, un promedio puede parecer representativo cuando en realidad se basa en muy pocos datos.
+
+Conocer el tamaño del estudio y el porcentaje de respuestas por grupo te permite valorar si los datos son suficientemente representativos para sacar conclusiones sólidas.
+
+## Preguntas guía para la exploración
+
+Usa estas preguntas para estructurar tu revisión inicial del dataset. No todas serán relevantes para todos los proyectos, pero recorrerlas te ayudará a no pasar nada por alto:
+
+<AccordionGroup>
+  <Accordion title="¿Qué representan los datos?" icon="circle-question" defaultOpen={true}>
+    Describe con tus propias palabras qué mide o registra cada fila del dataset. ¿Es una persona encuestada, un evento, una transacción, una observación? Entender la unidad de análisis es el primer paso para interpretar correctamente cualquier resultado.
+  </Accordion>
+  <Accordion title="¿Cuántos elementos estamos analizando?" icon="list-ol">
+    Cuenta el número total de filas (registros) del dataset. Este número define el tamaño de tu muestra y condiciona la solidez de las conclusiones que puedes extraer.
+  </Accordion>
+  <Accordion title="¿Cuántas variables tienen los datos?" icon="table-columns">
+    Cuenta el número de columnas y anota qué tipo de dato contiene cada una: texto, número, fecha, categoría. Identificar los tipos de variables te ayudará a elegir el método de análisis más adecuado para cada una.
+  </Accordion>
+  <Accordion title="¿Faltan datos?" icon="circle-xmark">
+    Revisa qué columnas tienen valores ausentes y en qué proporción. Si una variable tiene muchos valores en blanco, puede no ser adecuada para el análisis principal o requerir un tratamiento específico.
+  </Accordion>
+  <Accordion title="¿Los datos están organizados en grupos?" icon="layer-group">
+    Comprueba si el dataset incluye alguna variable categórica que permita agrupar los registros (por ejemplo, curso, género, departamento, año). Estos grupos suelen ser la base de comparaciones y segmentaciones en el análisis.
+  </Accordion>
+  <Accordion title="¿Existen valores extremos?" icon="chart-scatter">
+    Busca valores que se alejen mucho del resto en las columnas numéricas. Ya habrás revisado esto durante la limpieza, pero en la exploración conviene volver a comprobarlo con los datos ya limpios y calcular si esos extremos son razonables dentro del contexto del proyecto.
+  </Accordion>
+  <Accordion title="¿Cuáles son los valores máximos y mínimos?" icon="arrows-up-down">
+    Calcula el valor máximo y mínimo de cada variable numérica. Esto te da el rango real de los datos y te ayuda a detectar posibles errores que hayan pasado inadvertidos, así como a dimensionar correctamente los ejes de las visualizaciones posteriores.
+  </Accordion>
+</AccordionGroup>
+
+<Tip>
+  Anota las respuestas a estas preguntas en un documento compartido del equipo. Este "diario de exploración" será muy útil para redactar la sección metodológica cuando presentes los resultados.
+</Tip>

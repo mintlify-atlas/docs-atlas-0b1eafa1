@@ -1,0 +1,80 @@
+{
+  "projectType": "general",
+  "projectName": "Datosfera Lab",
+  "projectDescription": "Guía educativa de laboratorio de datos abiertos para aprender ciencia de datos de forma colaborativa, desde la recopilación hasta la visualización.",
+  "theme": "almond",
+  "primaryColor": "#3B82F6",
+  "lightColor": "#DBEAFE",
+  "darkColor": "#1E40AF",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guía",
+        "groups": [
+          {
+            "group": "Introducción",
+            "pages": [
+              "introduccion",
+              "ciencia-de-datos/sociedad-informacion-conocimiento",
+              "ciencia-de-datos/el-valor-de-los-datos",
+              "ciencia-de-datos/que-es-la-ciencia-de-datos",
+              "ciencia-de-datos/los-datos-y-sus-formatos"
+            ]
+          },
+          {
+            "group": "Recopilación de Datos",
+            "pages": [
+              "recopilacion-de-datos/recogida-de-datos",
+              "recopilacion-de-datos/solicitud-de-datos",
+              "recopilacion-de-datos/busqueda-datos-publicos"
+            ]
+          },
+          {
+            "group": "Limpieza y Análisis",
+            "pages": [
+              "limpieza-de-datos/limpieza-de-datos",
+              "limpieza-de-datos/importacion-de-datos",
+              "limpieza-de-datos/problemas-con-datos",
+              "analisis-de-datos/exploracion-general",
+              "analisis-de-datos/analisis-principal"
+            ]
+          },
+          {
+            "group": "Visualización",
+            "pages": [
+              "visualizacion-de-datos/introduccion",
+              "visualizacion-de-datos/elaboracion-de-visualizaciones"
+            ]
+          },
+          {
+            "group": "Herramientas y Recursos",
+            "pages": [
+              "herramientas/almacenamiento",
+              "herramientas/procesamiento-de-datos",
+              "herramientas/visualizacion",
+              "material-de-consulta/referencias",
+              "material-de-consulta/tutoriales-wikidata",
+              "material-de-consulta/laboratorio-estudios-criticos"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Guía paso a paso para proyectos de ciencia de datos colaborativos",
+    "Cobertura completa del ciclo de datos: recopilación, limpieza, análisis y visualización",
+    "Énfasis en datos abiertos y herramientas libres y gratuitas",
+    "Integración con Wikidata y plataformas de datos públicos",
+    "Orientado a equipos educativos y laboratorios de datos comunitarios"
+  ],
+  "publicApiSurface": [
+    "Recogida de datos mediante cuestionarios (Google Forms, Microsoft Forms)",
+    "Solicitud de datos a instituciones públicas",
+    "Búsqueda en portales de datos abiertos",
+    "Importación y limpieza en hojas de cálculo (LibreOffice, Google Sheets)",
+    "Procesamiento con OpenRefine y QuickStatements",
+    "Visualización de datos con herramientas libres",
+    "Tutoriales de Wikidata (SPARQL, QuickStatements)"
+  ]
+}
